@@ -1,0 +1,82 @@
+{
+  "title": "Gaia DR3 added 229 faint Butterfly Cluster candidates at a median angle of 0.32 degrees, predicting at least 30 Gaia DR4 additions within 0.23 to 0.43 degrees",
+  "abstract": "We predict that Gaia's fourth star catalogue will add at least 30 faint candidates in a field that extends one degree from the centre of the Butterfly Cluster. We expect half of them to lie within about 0.32 degrees of the centre, which would help observers decide where to search for faint cluster stars. The prediction fails if fewer than 30 qualify or if their median angle falls outside 0.23 to 0.43 degrees. The same cuts selected 142 sources in Gaia's second release and 333 in its third, with 104 returning, 38 leaving, and 229 entering at a median angle of 0.321 degrees. The 122 additions in eight comparison groups had a median angle of 0.774 degrees. Ground-based infrared images from VISTA (which used Gaia DR3 to set its coordinate reference frame) gave compatible motions and distances for 182 of the new candidates, at a median angle of 0.318 degrees. The cuts can include unrelated stars. The forecast uses the main DR4 source table and its links to DR3.",
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Butterfly Cluster",
+    "Messier 6",
+    "open star clusters",
+    "stellar motions",
+    "catalogue membership"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/results/radii.png",
+      "caption": "Cumulative sky-angle distributions inside one degree of the Butterfly Cluster centre. Half of the 229 new Gaia DR3 candidates (blue) lie within 0.321 degrees, half of the 104 candidates returning from DR2 (orange) lie within 0.356 degrees, and half of the 122 additions in eight comparison groups (dashed grey) lie within 0.774 degrees. The green band marks the 0.23 to 0.43 degree forecast for the median of the new DR4 candidates."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign asks for a numerical prediction that uses earlier observations of the sky."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab118",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Earlier membership work gives the centre and sky motion of the Butterfly Cluster."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The second Gaia release supplies the first selection."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The third Gaia release supplies the historical test and the reference sample for the forecast."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae2797",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Infrared positions from VISTA test the sky distribution with images from a different telescope."
+    },
+    {
+      "target": "doi:10.18727/archive/67",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The ESO VVV imaging survey supplies the ground-based infrared observations underlying VIRAC2."
+    },
+    {
+      "target": "doi:10.18727/archive/68",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The ESO VVVX extension survey supplies extended infrared imaging underlying VIRAC2."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4#datamodel",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The draft data model specifies the DR4 columns and the unit of the source match distance."
+    }
+  ]
+}
