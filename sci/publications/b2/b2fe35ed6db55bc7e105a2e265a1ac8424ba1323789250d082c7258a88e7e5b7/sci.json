@@ -1,0 +1,82 @@
+{
+  "title": "Gaia DR4 prediction: 23 Borrowed Time white dwarf candidates will pass a cluster distance and motion test 37 percentage points less often than 63 comparison stars",
+  "abstract": "We predict that the Gaia DR3 distance-and-motion gap between 23 white dwarf candidates with unusually long estimated cooling times and 63 comparison stars will persist in Gaia's fourth catalogue (DR4), with a forecast gap of 37 percentage points. A white dwarf is the dense remnant of a star, so a cooling time longer than the age of its proposed star cluster makes a common origin less likely. A gap outside 20 to 55 percentage points inclusive will disprove the forecast if at least 21 of the 23 candidates and 57 of the 63 comparison stars are eligible in Gaia DR4. Under our primary anisotropic DR4 error-scaling model, this interval carries a 93.6% model-implied pass probability (79.7% under tighter clustering, and 16.1% under an equal-offset null). In Gaia DR3, 10 of the 23 candidates and 54 of the 63 comparison stars passed the test (a 42.2-point gap), and Gaia DR2 gave 44.1 points after recovering changed star identifiers. The motion cut accounted for the full DR3 difference. The two lists share no clusters, which limits interpretation to these particular stars. We call the 23-candidate list the Borrowed Time catalogue.",
+  "keywords": [
+    "Gaia DR4 prediction",
+    "white dwarfs",
+    "stellar cooling",
+    "open clusters",
+    "proper motion",
+    "Borrowed Time catalogue"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign asks for a forecast with a fixed release-day test."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae3f07",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The published white dwarf candidates, cooling times and cluster ages define the starting sample."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348662",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The cluster ages, positions and velocities define the second age cut and the motion test."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202038192",
+      "relations": [
+        "uses"
+      ],
+      "reason": "A third set of cluster ages checks part of the age selection."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202661206",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The authors had already tagged 14 overlapping pairs as old."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR2 gives earlier positions, distances and motions."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 gives the current positions, distances and motions."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4#datamodel",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The draft data model specifies the release-day columns."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/results/cooling-and-motion.png",
+      "caption": "The left panel shows model estimates of cluster ages and cooling times for the two fixed lists. The right panel gives the counts that passed the distance and motion test in two earlier Gaia catalogues."
+    }
+  ]
+}
