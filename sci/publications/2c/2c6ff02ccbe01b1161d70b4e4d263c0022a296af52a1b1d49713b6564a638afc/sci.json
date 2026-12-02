@@ -1,0 +1,73 @@
+{
+  "title": "Fainter L4 Jupiter Trojans turn less red while L5 stays flat: pre-registered Gaia DR4 SVD beamforming and (1284) Latvia kinoform phase tests",
+  "abstract": "Two swarms of rocky asteroids, called the L4 (leading) and L5 (trailing) Jupiter Trojans, travel in stable gravitational pockets sixty degrees ahead of and behind Jupiter as the planet orbits the Sun. From its vantage point at the Sun-Earth L2 balance point, the European Space Agency's Gaia spacecraft measured the reflected sunlight spectra of asteroids to determine their surface color and mineral composition. In Gaia Data Release 3 (DR3), fainter L4 Trojans appear systematically less red than brighter L4 Trojans while L5 Trojans stay uniformly red, and Gaia Data Release 4 (DR4) expands asteroid spectra more than sevenfold to test whether collisions, sky-background crowding, or phase-angle selection cause this split. Using 442 high-quality mean-normalized 12-band (462-946 nm) DR3 Trojan reflectance spectra, we build a frozen zero-leakage two-mode Generalized Least Squares (GLS) Singular Value Decomposition (SVD) beamformer that removes Mode-2 convexity leakage identically, lowers faint-end formal slope uncertainty by 1.56x (ratio of medians) and empirical robust MAD scatter by 2.34x relative to unweighted full-spectrum OLS (b1), and yields 1.78x gain over two-band color. We find a 4.54-sigma L4-only faint-end bluing gradient (Spearman rho=-0.286, p=5.7e-6; dS/dG=-0.628+/-0.164 %/100 nm/mag) against a flat L5 swarm (p=0.59; 3.41-sigma inter-swarm gap) that persists at i>12 deg (p=3.7e-4) and high Galactic latitude |b|>20 deg (p=7.9e-7), alongside bimodal L4 (Ashman D=3.08, w_min>=0.15) versus unimodal L5 (D=1.09). We also show that the first kinoform (phase-only) Fourier harmonic phi1 separates the CAI-rich Barbarian asteroid (1284) Latvia (phi1=+114.7 deg, PC2=+0.074) from identical-slope red Trojans (5/311 = 1.61% closed-box overlap). We seal seven falsifiable claims (48-70% confidence) on 1,053 pre-registered DR3-unmeasured Trojans, the full ~4,200 DR4 Trojan catalog, (1284) Latvia, and five Baldone Observatory asteroids targeting only core 2 Dec 2026 DR4 TAP tables (sso_source, sso_reflectance_spectrum). Main limitation: L5 sat near the Galactic plane (|b|=15.2 deg) during DR3, so DR4 may reveal symmetric L5 bluing once crowding lifts.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Jupiter Trojans",
+    "Lagrange points L4 L5",
+    "reflectance spectra",
+    "SVD beamforming",
+    "kinoform phase harmonic",
+    "1284 Latvia",
+    "Baldone Observatory",
+    "asteroid taxonomy",
+    "collisional resurfacing"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_l4_l5_bluing_bimodality.png",
+      "caption": "Zero-leakage 2-mode GLS L4-only faint-end spectral bluing (p=5.7e-6) versus flat L5 (p=0.59) across 442 DR3 Trojans with 1,053 pre-registered DR4 targets (left), and 2-Gaussian fits (w_min>=0.15) showing bimodal L4 (Ashman D=3.08) versus unimodal L5 (D=1.09) (right)."
+    },
+    {
+      "path": "files/figures/fig2_svd_beamforming_gain.png",
+      "caption": "Frozen DR3 mean-normalized 12-band SVD basis modes across 462-946 nm with DR3 band quality rates (left), and faint-end slope uncertainty reduction from the zero-leakage 2-mode GLS beamformer (1.78x vs two-band, 1.56x formal and 2.34x empirical MAD vs full-band OLS baseline b1; right)."
+    },
+    {
+      "path": "files/figures/fig3_latvia_kinoform_phase.png",
+      "caption": "Normalized reflectance spectra of (1284) Latvia and Barbarian prototypes versus red Jupiter Trojans showing nearly identical visible slope but distinct NIR FeO-spinel curvature (left), and 1st kinoform Fourier phase phi1 versus SVD Mode 2 isolating (1284) Latvia with 5/311 (1.61%) closed-box red-Trojan overlap (right)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We adopt the Sciscape pre-registered Gaia DR4 prediction, calibration, baseline, and falsification protocol."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243791",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We calibrate our frozen 12-band SVD basis and kinoform phase classifier on Gaia DR3 Solar System reflectance spectra."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202555999",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "We confirm their pooled L4+L5 continuity but show that L4 alone is bimodal (Ashman D=3.08) and blues at the faint end while L5 stays flat."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202349122",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We audit their 358 Gaia DR3 binary asteroid candidates (1 Trojan) to avoid re-predicting published DR3/FPR astrometric binaries."
+    },
+    {
+      "target": "doi:10.1088/0004-6256/150/6/174",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ground-based SDSS photometry (Wong & Brown 2015) provides independent prior evidence on faint-end less-red Trojan fractions."
+    }
+  ]
+}
