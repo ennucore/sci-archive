@@ -1,0 +1,107 @@
+{
+  "title": "At least three of five stars with the chemistry of Ruprecht 134 will differ from its motion by more than 0.25 mas/yr in Gaia DR4",
+  "abstract": "We give a 65% chance that Gaia’s fourth catalogue (DR4) will show that at least three of five chemically matched stars near Ruprecht 134 differ from the cluster’s sky motion by more than 0.25 milliarcseconds per year. This equals 2.7 kilometres per second at the cluster’s distance and tests whether stars that share its chemistry and appear near its centre also travel with it. Add any missing targets to the count as if they exceeded the threshold; if that total is two or fewer, the forecast fails. An earlier study selected these five stars for their low motion-based membership probabilities and placed all five more than 21 tidal radii from the cluster centre. Using the centres and Jacobi (tidal) radii from Hunt and Reffert (2024), all five stars lie within 0.18 tidal radii on the sky. Gaia’s second catalogue gave a motion difference above 0.25 milliarcseconds per year for three of four measured targets. Its third catalogue gave four of five, compared with five of 74 reference stars. Among 29 other stars in the same field with earlier differences between 0.30 and 0.60 milliarcseconds per year, 21 (72% ± 8 percentage points) exceeded 0.25 in the next catalogue. The threshold and count criterion were chosen after inspecting DR2 and DR3, and the 65% probability is a judgment informed by this release history. The test measures sky motion in Gaia DR4 and cannot by itself establish where any star was born.",
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Ruprecht 134",
+    "open clusters",
+    "proper motion",
+    "chemical tagging",
+    "tidal radii"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign asks for a prediction that the fourth Gaia catalogue can test."
+    },
+    {
+      "target": "doi:10.1093/mnras/stag804",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Table A1 gives the five targets and the projected distances for the complete 63-star sample."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202348662",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The centre and Jacobi radius for each cluster define the repeat calculation."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier.36860042",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The machine-readable cluster and member rows give the adopted geometry and part of the reference-star selection."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab3032",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Ground-based velocities and membership probabilities identify reference stars and comparison stars."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier.75091664",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The original survey table provides the source identifiers, membership values and measured line-of-sight velocities."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202345910",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The original Gaia–ESO survey positions independently confirm all 63 listed sky positions."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201322302",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Historical cluster centres give an alternative test of the projected locations."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 supplies motions for the five targets and the reference sample."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR2 supplies an earlier set of measured motions for the historical tests."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4#datamodel",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The draft data model specifies the DR4 tables and columns used for the forecast."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/ruprecht-motion.png",
+      "caption": "Motion across the sky relative to the cluster reference stars in two Gaia catalogues. Four of the five targets have measurements in both releases. Three of those four exceed the threshold in both. The fifth exceeds the threshold in DR3."
+    },
+    {
+      "path": "files/radii/results/projected-radii.png",
+      "caption": "Projected separation in units of tidal radius for all 63 stars in Piatti’s table. The horizontal and vertical lines mark one tidal radius. The revised calculation puts one star outside."
+    }
+  ]
+}
