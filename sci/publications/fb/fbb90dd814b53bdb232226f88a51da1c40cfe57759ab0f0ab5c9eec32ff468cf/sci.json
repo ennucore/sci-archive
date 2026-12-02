@@ -1,0 +1,117 @@
+{
+  "title": "Gaia DR4 will give 55 blue Butterfly Cluster candidates 1.50 times the sky-motion spread of 70 redder candidates, within 1.15 to 1.85",
+  "abstract": "In Gaia DR4, the sky-motion spread of 55 blue Butterfly Cluster candidate members will be 1.50 times that of 70 redder candidates. Simple energy equipartition predicts a ratio below 1 because heavier stars slow down, so a larger spread among blue stars runs opposite to equipartition and shows that colour alone cannot stand in for mass when comparing stellar speeds. A ratio below 1.15 or above 1.85 will disprove this forecast if at least 90% of each group has one unambiguous DR4 counterpart with finite proper motion. The observed ratios were 1.49 in Gaia DR2 and 1.54 in Gaia DR3 (star-resampling 95% bootstrap interval 1.07 to 1.93). Removing the two fastest stars in each group gave 1.44 in DR3, and matching groups by distance from the cluster center gave 1.43. A separate Gaia-ESO selection using ground-based line-of-sight speeds and parallax, without proper-motion cuts, gave 1.18 in DR3 (95% bootstrap interval 0.56 to 3.07), and 0.91 in DR2 and 1.15 in DR3 for a narrower speed window. That control is consistent with no colour effect, so the 1.50 forecast may partly reflect the Hunt and Reffert selection. We test the fixed 125-star roster using the adopted DR4 proper motions in gaiadr4.gaia_source linked through gaiadr4.dr3_neighbourhood.",
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Butterfly Cluster",
+    "Messier 6",
+    "stellar proper motion",
+    "stellar kinematics",
+    "open clusters"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/motion.png",
+      "caption": "Gaia DR3 sky-motion spread in two fixed colour groups. The dots give the median differences from the group centers: 0.360 and 0.235 milliarcseconds per year (0.79 and 0.51 kilometres per second at parallax 2.17 milliarcseconds)."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The campaign asks for a numerical prediction about Gaia DR4."
+    },
+    {
+      "target": "doi:10.1007/s12036-025-10104-5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The authors identified two possible fast hot, blue stars in the Butterfly Cluster."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202346285",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Hunt and Reffert member catalogue defines the primary sample."
+    },
+    {
+      "target": "doi:10.26093/cds/vizier/bc-n1/lbbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "VizieR table J/A+A/673/A114/members (corrected version, CDS publication date 2026-07-01) supplies the frozen source identifiers."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aad690",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gao supplies independent membership selections made with Gaia DR2."
+    },
+    {
+      "target": "doi:10.1093/mnras/stad2826",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Perren and colleagues introduce the Unified Cluster Catalogue used as a third membership list."
+    },
+    {
+      "target": "https://ucc.ar/_clusters/ngc6405/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Unified Cluster Catalogue portal supplies the public NGC 6405 member download."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab3032",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The Gaia-ESO target catalogue supplies ground-based line-of-sight speeds."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202140807",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The authors give the brightness-dependent correction for the Gaia reference frame."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/201833051",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR2 supplies the earlier sky motion measurements."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 supplies the colours, later motions, and position-fit quality measures."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4#datamodel",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The draft data model describes the two tables and the fields for the forecast score."
+    },
+    {
+      "target": "sci:sha256:7f59fa76adb4d6502e6684d469d7ab3ebe0501b0aa0b6e9be244186d43d3782c",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "An earlier SCI study of fast wide pairs motivates checking selection on apparent motion."
+    }
+  ]
+}
