@@ -1,0 +1,73 @@
+{
+  "title": "Singular value decomposition and coherent beamforming separate disguised twin binaries from rapid rotators before Gaia DR4",
+  "abstract": "When a single star spins fast, its dark spectral lines smear out evenly in wavelength. Two nearly identical stars in a tight orbit can mimic that same smeared signature when one telescope spectrum blends their shifting light together. Before Gaia Data Release 4 opens on 2 December 2026, we separate hidden twin pairs from true fast spinners among 5,901 nearby Sun-like stars within 250 parsecs and seal eight testable predictions.\n\nAs documented for Gaia Data Release 3 (DR3), zero of 5,376 confirmed double-lined spectroscopic binaries (SB2s) have a published line-broadening velocity (vbroad). Disguised twin binaries that escaped DR3 SB2 detection still carry inflated DR3 vbroad values. Among 16,938 Sun-like FGK main-sequence stars within 100 parsecs, the photometric twin-binary fraction below the Kraft break jumps 9.0x from 4.9% (95% CI 4.5-5.3%) at vbroad < 10 km/s to 44.1% (95% CI 32.2-56.7%) at 20-25 km/s. Across 2,737 matched high-vbroad pairs within 250 parsecs, twin-sequence stars show 1.89x larger radial-velocity amplitudes (paired Wilcoxon p = 2.2e-80) and 5.0x fewer rotation-modulation detections than single-sequence stars. We apply equal-variance Singular Value Decomposition (SVD) and coherent multi-channel beamforming across eight Doppler, photometric, and astrometric channels to our frozen 5,901-star G_RVS <= 11 catalog, and define three mutually exclusive rule-based subsets: 695 tight unresolved disguised SB2 candidates (Island 1), 1,235 partially resolved scan-angle binary candidates (Island 2), and 225 pure single rapid rotator candidates (Island 3). On a zero-leakage test without photometry, the non-photometric coherent beamformer predicts photometric twins at ROC-AUC = 0.660 gap-free across all 5,901 stars (0.736 on clean twin vs single contrast), beating vbroad alone (0.516 / 0.538). In a DR2-to-DR3 consistency check (356 matched stars; 241 with DR2 radial velocities), 58.7% of Island 1 shifts by > 5 km/s versus 0.0% (0/149) of Island 3 (p = 1.2e-28) at identical parallax stability (p = 0.33). We freeze all 5,901 scores, baselines, and deterministic scoring code for core Gaia DR4 TAP tables. Main limitation: DR4 draft column definitions are preliminary, and DR3 proxy probabilities may require recalibration if DR4 TODCOR prevalence differs.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "spectroscopic binaries",
+    "Doppler broadening",
+    "vbroad",
+    "TODCOR",
+    "singular value decomposition",
+    "coherent beamforming",
+    "solar neighborhood",
+    "stellar rotation",
+    "scan-angle harmonics"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_cmd_twin_pileup.png",
+      "caption": "Color-magnitude diagram of 5,901 nearby FGK stars with DR3 vbroad > 20 km/s colored by unsupervised SVD SV1 alongside 1,245 DR3 confirmed SB2s (all with vbroad = NULL), plus the 9.0x twin-sequence pile-up across vbroad bins for 100 pc GK dwarfs."
+    },
+    {
+      "path": "files/figures/fig2_svd_islands_deciles.png",
+      "caption": "Unsupervised 8-channel SVD SV1 deciles exposing the DR3 SB1/SB2 blind-spot turnover in D9, three rule-defined mutually exclusive subsets projected in the SVD plane, and zero-leakage ROC curves without photometric input."
+    },
+    {
+      "path": "files/figures/fig3_dr2_bridge_and_2nd_harmonic.png",
+      "caption": "DR2-to-DR3 consistency check showing 58.7% vs 0.0% radial-velocity shifts above 5 km/s between Island 1 and Island 3 at identical parallax stability, alongside SNR-detrended 2nd-harmonic Doppler line-width breathing rising monotonically across SV1 deciles D0 to D9."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We follow the pre-registered Gaia DR4 prediction and sealed-claim verification protocol."
+    },
+    {
+      "target": "doi:10.1086/173605",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Zucker and Mazeh (1994) invented the TODCOR two-dimensional cross-correlation algorithm that Gaia DR4 uses to detect double-lined binaries."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243809",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Fremat et al. (2023) define and validate the Gaia DR3 RVS line-broadening velocity vbroad and its epoch dispersion formula."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202244220",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Katz et al. (2023) document Gaia DR3 radial velocity properties, SB2 withholding, and variability diagnostics."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245353",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Holl et al. (2023) characterize Gaia scan-angle-dependent harmonic signals from partially resolved binaries."
+    }
+  ]
+}
