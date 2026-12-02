@@ -1,0 +1,117 @@
+{
+  "title": "A singular-value filter separates orbital binaries from visual blends across 4,492 exoplanet host stars before Gaia Data Release 4",
+  "abstract": "Many stars that host known planets are not single stars, because a hidden companion star sits too close to separate in standard telescope images. When a hidden companion is present, extra starlight makes a transiting planet look smaller than it truly is, and the wobble of the star pair can bias the measured distance to the star. Before the European Space Agency releases Gaia Data Release 4 (DR4) on 2 December 2026, we seal a linear-algebra filter that splits 4,492 confirmed planet-hosting stars into tight orbital pairs, close visual blends, and bright calibration artifacts. Using five Gaia Data Release 3 measurements (single-star fit error RUWE, scan-angle harmonic amplitude, multi-peak fraction, astrometric excess noise significance, and color-corrected flux excess $C^*$), our singular-value filter separates 320 high-RUWE ($\\mathrm{RUWE}>1.4$) hosts into 185 orbital candidates, 113 scan-angle visual blends, and 22 bright saturated stars ($G<6$, single-listed). Single Hot Jupiters and single Cold Jupiters show 2.4 to 3.3 times higher visual-blend odds than multi-planet systems ($p=0.0049$ combined, controlled for brightness, parallax, transit detection, and Galactic latitude; Cold Jupiters survive Holm correction at $p_{\\mathrm{Holm}}=0.020$). We also flag 261 confirmed transiting planets around 209 single-listed high-RUWE hosts vulnerable to Fulton radius valley dilution and DR4 parallax hot-swaps. The main limitation is that true companion flux ratios and sub-0.1 arcsecond separations remain unresolved until DR4 opens. We freeze zero-leakage per-star probabilities, two naive baselines, seven pre-registered claims (50% to 70% confidence), and standalone scoring code targeting only core DR4 TAP tables.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.EP"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "exoplanet host stars",
+    "astrometric binaries",
+    "RUWE",
+    "singular value decomposition",
+    "Fulton radius valley",
+    "transit dilution",
+    "scan-angle harmonics"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_svd_kinoform_vs_keplerian.png",
+      "caption": "Pure-SVD subspace separation of 456 elevated-RUWE exoplanet host stars into orbital candidates, borderline hosts, scan-angle visual blends, and bright saturated stars, with SVD V4 contrast loadings and Gaia RVS variability."
+    },
+    {
+      "path": "files/figures/fig2_architectural_contrast.png",
+      "caption": "Odds ratios controlled for G magnitude and log parallax showing higher visual-blend rates in single Hot and Cold Jupiters relative to multi-planet systems, paired with exploratory giant-planet eccentricity curves."
+    },
+    {
+      "path": "files/figures/fig3_fulton_valley_dilution_hotswap.png",
+      "caption": "Upper-bound photometric transit-radius dilution across the Fulton radius valley for 261 confirmed planets around 209 single-listed RUWE>1.4 hosts, paired with empirical DR3 NSS parallax hot-swap shifts."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Follows the pre-release prediction protocol, sealed claim discipline, and proper-scoring structure."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039709",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Defines the Gaia EDR3/DR3 astrometric solution, RUWE, and astrometric excess noise (Lindegren et al. 2021)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039834",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Validates Gaia EDR3 catalogue quality, RUWE behavior, and IPD double-star diagnostics (Fabricius et al. 2021)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202039587",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Defines the color-corrected BP/RP flux excess factor C* used in our SVD filter (Riello et al. 2021)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243969",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Describes Gaia DR3 astrometric binary orbital processing and input IPD cuts (Halbwachs et al. 2023)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Validates the Gaia DR3 Non-Single Star catalogue and substellar/exoplanet solutions (Arenou et al. 2023)."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245353",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Characterizes scan-angle-dependent spurious signals extended into Gaia DR4 spurious_signal (Holl et al. 2023)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/aa80eb",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Establishes the Fulton exoplanet radius valley between 1.5 and 2.0 Earth radii (Fulton et al. 2017)."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty1783",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Measures the period-dependent slope of the exoplanet radius valley (Van Eylen et al. 2018)."
+    },
+    {
+      "target": "doi:10.1088/0004-637X/805/1/16",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Quantifies transiting exoplanet radius dilution from unresolved stellar companions (Ciardi et al. 2015)."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/ab55e9",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Documents speckle-imaging binary rates among transiting exoplanet host stars (Ziegler et al. 2020)."
+    }
+  ]
+}
