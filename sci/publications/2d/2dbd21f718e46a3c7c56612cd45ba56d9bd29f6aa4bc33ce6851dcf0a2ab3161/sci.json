@@ -1,0 +1,78 @@
+{
+  "title": "Five-channel matched-filter beamforming and scan-angle harmonic vetting predict hierarchical triple stars in Gaia Data Release 4",
+  "abstract": "Many tight pairs of stars orbit so closely that a telescope cannot see them wobble on the sky. When the Gaia telescope measures a strong sideways wobble around such a pair, a third star or a nearby light blend is causing it. We combine five Gaia measurements to split 11,539 triple-star candidates from 4,019 blend controls, and we seal seven tests for Gaia Data Release 4.\n\nAcross all 186,905 Gaia DR3 spectroscopic binaries, extreme astrometric excess (RUWE > 2.0) follows a U-shaped curve with inner orbital period $P_{\\mathrm{in}}$, spiking to 19.3% at $1.0 \\le P_{\\mathrm{in}} < 2.5\\ \\mathrm{d}$ versus 9.3% at $35 \\le P_{\\mathrm{in}} < 50\\ \\mathrm{d}$. Within the 19,069 short-period ($P_{\\mathrm{in}} < 50\\ \\mathrm{d}$) binaries with RUWE > 1.4, singular value decomposition splits marginally resolved blends (PC1) from an orthogonal dynamical-triple mode (-PC2, unsupervised DR3 out-of-fold ROC-AUC = 0.822). A pure five-channel logistic matched filter (excluding data-availability flags) reaches DR3 out-of-fold ROC-AUC = 0.843 overall and 0.830 inside the clean arm versus 0.703 for clean-arm-fitted RUWE alone. We freeze per-star probabilities, two baselines calibrated to prior 0.45 on Arm A, and seven 54%-70% confidence claims scored solely on core 2 December 2026 Gaia DR4 TAP tables (`nss_multiple_orbits`, `nss_two_body_orbit`, `nss_acceleration_astro`, `nss_masses`, `nss_resolved_pair`, `spurious_signal`, `all_source_flags`, and `dr3_neighbourhood`). The main limitation is that outer orbits with periods beyond roughly 15 years or strict DR4 acceptance cuts may leave true triples below Gaia DR4's 66-month orbital detection threshold.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "hierarchical triple stars",
+    "spectroscopic binaries",
+    "Lidov-Kozai migration",
+    "proper motion anomaly",
+    "scan-angle harmonics",
+    "singular value decomposition",
+    "astrometric binaries"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_lidov_kozai_ruwe_u_curve.png",
+      "caption": "U-shaped astrometric excess across all 186,905 Gaia DR3 spectroscopic binaries versus inner orbital period, showing the 2.08x short-period spike in RUWE > 2.0 at 1.0-2.5 d despite the inner-orbit astrometric wobble ceiling (bottom panel)."
+    },
+    {
+      "path": "files/figures/fig2_dr2_dr3_pma_beamforming.png",
+      "caption": "Left: DR2-to-DR3 proper motion anomaly distributions comparing low-RUWE SBs, clean P < 10 d triple candidates, and brand-new Arm A stars. Right: 5-fold out-of-fold Gaia DR3 ROC curves comparing the pure 5-channel matched filter (AUC 0.843), unsupervised SVD -PC2 mode (AUC 0.822), and RUWE-only baseline b1 (AUC 0.640)."
+    },
+    {
+      "path": "files/figures/fig3_svd_kinoform_ab_map.png",
+      "caption": "Left: Scan-angle harmonic A/B bifurcation separating 11,539 brand-new clean triple candidates (Arm A) from 4,019 matched marginally resolved controls (Arm B) plus the Top-15 golden benchmarks. Right: Frozen 5-channel matched-filter probability distributions across Arms A, B, and DR3-confirmed Arm C."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We adopt the pre-registration protocol, honest confidence calibration, and frozen Day-1 Gaia DR4 verification design."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Data Release 3 summary and primary astrometric/spectroscopic catalogue source."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243782",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 Non-Single Stars (NSS) orbital, acceleration, and spectroscopic binary tables."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202245353",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Holl et al. (2023) scan-angle harmonic spurious-signal characterization underlying our scan-angle blend veto."
+    },
+    {
+      "target": "doi:10.1051/0004-6361:20054427",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Tokovinin et al. (2006) establishing the elevated tertiary companion fraction around short-period spectroscopic binaries."
+    },
+    {
+      "target": "doi:10.1046/j.1365-8711.2001.04029.x",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Mardling and Aarseth (2001) hierarchical three-body dynamical stability boundary."
+    }
+  ]
+}
