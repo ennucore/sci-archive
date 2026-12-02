@@ -1,0 +1,71 @@
+{
+  "title": "Gaia DR3 scan-angle phase predicts hidden companion position angles and odd-even diffraction parity in Gaia DR4",
+  "abstract": "Many stars that look single in space telescope images actually hide a close companion star just a fraction of an arcsecond away. The European Space Agency's Gaia spacecraft sweeps across each star from many different angles over several years, and a hidden companion stretches the star's image more along one direction than along the perpendicular direction. This pre-registered forecast uses those directional image-fit residuals in Gaia Data Release 3 (DR3), which most pipelines discard as noise flags, to predict the exact sky orientation and brightness symmetry of hidden companions before Gaia Data Release 4 (DR4) opens on 2 December 2026 at 11:00 UTC.\n\nCalibrating on 3,994 resolved close visual pairs across six Gaia DR3 sky patches in both hemispheres, we find that for 1D-window primaries ($G \\ge 13$, separation $0.15^{\\prime\\prime}$ to $1.0^{\\prime\\prime}$, amplitude $> 0.08$, scan anisotropy $k_2 < 0.5$, $N=224$), the shifted phase $\\hat{\\theta}_{90} = (\\phi_{\\mathrm{IPD}} + 90^\\circ) \\bmod 180^\\circ$ recovers true sky position angles with axial concentration $r_2 = 0.876$, median absolute error $\\mathrm{MedAE} = 6.5^\\circ$, and $87.5\\%$ within $\\pm 15^\\circ$ (versus $16.7\\%$ random and $26.3\\%$ for scan-law baseline $b_1$). We also identify a $0^\\circ \\leftrightarrow 90^\\circ$ window-geometry phase flip and a sharp accuracy cliff at $k_2 \\ge 0.6$. We freeze 1,634 DR3 targets across field doubles, high-$k_2$ controls, exoplanet hosts, 100-pc cooling white dwarfs, and Butterfly Cluster M6, plus 55 matched SOAR speckle pairs ($0.05^{\\prime\\prime}$ to $0.14^{\\prime\\prime}$) to test whether unequal binaries elevate odd astrometric harmonics ($K_3, K_5$) over even photometric harmonics ($K_2, K_4$) in gaiadr4.spurious_signal. Main limitations: empirical calibration covers 1D windows ($G \\ge 13$) and DR3-resolved separations, while DR3-unresolved stars newly resolved in DR4 will concentrate near $0.15^{\\prime\\prime}$ to $0.45^{\\prime\\prime}$, and bright 2D-window stars ($G < 13$) remain uncalibrated until DR4.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.IM"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Gaia DR3",
+    "binary stars",
+    "beamforming",
+    "direction of arrival",
+    "kinoform",
+    "singular value decomposition",
+    "scan angle harmonics",
+    "exoplanet hosts",
+    "white dwarfs",
+    "open clusters"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_dr3_doa_calibration.png",
+      "caption": "Gaia DR3 six-field ground-truth calibration (N=224 golden Tier-1 primaries): predicted position angle versus true sky position angle (r2=0.876, MedAE=6.5 deg, 87.5% within +/-15 deg) and the raw 90-degree primary lock alongside the 0/90-degree phase-flip bimodality on unequal secondaries."
+    },
+    {
+      "path": "files/figures/fig2_regime_boundaries.png",
+      "caption": "Empirical operating map on Gaia DR3 close pairs showing recovery accuracy across separation (0.15 to 1.0 arcsec operating window and 1.1 arcsec horizon), ipd_gof_harmonic_amplitude scaling, and the sharp degradation cliff at scan_direction_strength_k2 >= 0.6."
+    },
+    {
+      "path": "files/figures/fig3_pre_dr4_roster_and_parity.png",
+      "caption": "Frozen pre-DR4 forecast datasets: (A) 1,634 DR3 targets spanning DR3-isolated field doubles, high-k2 controls, exoplanet hosts, 100-pc cooling white dwarfs, and Butterfly Cluster M6; (B) 55 matched SOAR speckle pairs (0.05 to 0.14 arcsec) comparing near-equal twins against unequal binaries for the gaiadr4.spurious_signal parity test."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Follows the Sciscape pre-registered Gaia DR4 forecast methodology and verification standards."
+    },
+    {
+      "target": "https://gea.esac.esa.int/archive/",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ESA Gaia Archive serving Gaia DR3 calibration tables and Gaia DR4 core TAP verification tables."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Official ESA Gaia DR4 release overview and preliminary catalogue data model."
+    },
+    {
+      "target": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ARI Heidelberg Gaia DR3 TAP mirror used to extract the six-field calibration pairs and frozen target roster."
+    }
+  ]
+}
