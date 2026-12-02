@@ -1,0 +1,71 @@
+{
+  "title": "Gaia DR4 pre-registration: whitened beamforming and SVD test binary fractions in 13,274 100-pc cooling white dwarfs and 73 open-cluster white-dwarf candidates",
+  "abstract": "White dwarfs are dense stellar cores that no longer fuse fuel and slowly cool over billions of years. Using 13,274 clean white dwarfs within 100 parsecs and 73 white-dwarf candidates across six star clusters (including the Butterfly Cluster, M6), we freeze seven quantitative predictions for Gaia Data Release 4 to separate single-star crystal cooling stalls from merged or orbiting pairs. Our frozen Python scorer falsifies these claims if heavy stalled white dwarfs hold short-period companions at normal rates, if well-constrained orbits between 1,100 and 1,800 days stay circular, if our whitened binary filter fails to beat two simple baselines, or if Gaia DR4 confirms fewer than four M6 white dwarfs or fewer than three binary cluster white dwarfs.\n\nFrom Gaia's Sun-Earth L2 Lagrange-point orbit, DR3 published only 67 all-sky white dwarfs with astrometric orbits or accelerations (38 orbits, 29 accelerations), and 78.9% of the orbits are circular ($e < 0.10$) from past mass transfer through the inner Lagrangian L1 point. Meanwhile, B-branch helium-atmosphere white dwarfs show a 3.5x to 3.8x DR3 anomaly deficit relative to A-branch hydrogen-atmosphere white dwarfs. Using 8-channel singular value decomposition (SVD) and covariance-whitened Wiener/MVDR matched-filter beamforming (MF-BF) across the DR2-to-DR3 temporal bridge, we cancel static kinoform-like scan-angle phase-fringe harmonics and rank 6,401 bright ($G < 18$) non-binary 100-pc white dwarfs ahead of Gaia DR4, while testing how DR4 hot-swaps single-star all_source_astrometry for orbital astrometry in gaia_source. In the crowded Galactic-plane Butterfly Cluster (M6, $d = 459$ pc, Galactic L1/L2 Lagrangian Jacobi tidal radius $r_J = 12.0$ to $12.8$ pc), crowding corrupts 25 of 27 DR3 core white-dwarf candidates, leaving two clean core white dwarfs plus candidate escaping white dwarfs near $r_J$. We freeze seven falsifiable claims (48% to 58% confidence) scored strictly on core Gaia DR4 TAP tables.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.SR"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "astro-ph.GA"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4 prediction",
+    "white dwarfs",
+    "Q-branch cooling delay",
+    "Butterfly Cluster M6",
+    "astrometric binaries",
+    "matched-filter beamforming",
+    "singular value decomposition",
+    "Lagrangian tidal boundary",
+    "kinoform scan-angle harmonics",
+    "open clusters",
+    "pre-registration"
+  ],
+  "display": [
+    {
+      "path": "files/figures/fig1_wd_cmd_cooling_butterfly.png",
+      "caption": "Color-magnitude diagrams of 13,274 clean 100-pc Gaia DR3 cooling white dwarfs (left, showing the A-branch ridge, overluminous region, Q-branch box, 67 DR3 non-single-star white dwarfs, and top-100 whitened beamformer candidates) and 73 white-dwarf candidates in the Butterfly Cluster (M6) and five benchmark open clusters (right)."
+    },
+    {
+      "path": "files/figures/fig2_svd_beamformer_bridge.png",
+      "caption": "Left: 8-channel singular value decomposition (SVD) loadings across 6,431 bright (G < 18) 100-pc white dwarfs with a DR2-to-DR3 bridge, separating orbital wobble (SV1), cooling/kinematic age (SV2), and static scan-angle harmonics (SV3/SV4). Right: 5-fold cross-validated recall of DR3 non-single-star white dwarfs comparing our whitened matched-filter beamformer (MF-BF) and RUWE-free MF-BF against two simple baselines (b0: RUWE only; b1: CMD overluminosity only)."
+    },
+    {
+      "path": "files/figures/fig3_l1_wall_dr4_predictions.png",
+      "caption": "Left: Orbital eccentricity versus period for all 38 Gaia DR3 astrometric-orbit white dwarfs, showing the Lagrangian L1 circularization wall (78.9% with e < 0.10) and the DR4 long-period test zone (Claim C3, P in [1100, 1800] days). Right: Model-dependent inverted white-dwarf mass-radius photocenter offset factor |f - beta| versus mass ratio q."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Follows the Gaia DR4 pre-registration protocol and scoring conventions."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia Data Release 3 summary and source catalog used to construct all pre-DR4 cooling white dwarf samples and baselines."
+    },
+    {
+      "target": "doi:10.1038/s41586-024-07102-y",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Bedard, Blouin, and Cheng (2024) buoyant Ne-22 crystal distillation model for the Q-branch cooling stall tested by Claims C1 and C2."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ab4989",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cheng, Cummings, and Menard (2019) discovery of the Gaia Q-branch extra cooling delay and high transverse-velocity population."
+    }
+  ]
+}
