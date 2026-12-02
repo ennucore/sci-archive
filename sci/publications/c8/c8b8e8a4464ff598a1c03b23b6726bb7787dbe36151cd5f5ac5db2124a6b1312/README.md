@@ -1,0 +1,67 @@
+We give a 65% chance that Gaia’s fourth catalogue will rank the fainter of two white dwarf candidates near the Butterfly Cluster as bluer, if it reports both colours. The colour of a white dwarf, the cooling core left by a star, helps astronomers estimate how long it has cooled. An equal or redder colour for the fainter star would score against the prediction.
+
+## Why these two stars matter
+
+Yan and colleagues estimated cooling times of 55 million years for the brighter candidate and 150 million years for the fainter one. Jadhav and colleagues placed the fainter candidate on the expected cooling sequence of the cluster. They also flagged a nearby source. Their adopted cluster age was 78 million years. Yan and colleagues used 300 million years. This makes the fainter candidate worth a closer look. A change in its measured colour would change one input to its cooling age. The two stars' membership in the cluster remains uncertain. [Yan et al., Table 5](https://doi.org/10.3847/1538-4357/ae3f07) · [Jadhav et al., Figure C.26](https://doi.org/10.1051/0004-6361/202661206)
+
+| Target | Gaia DR3 source identifier | Gaia broad-band magnitude | Sky position in degrees (epoch J2016.0) |
+|---|---|---:|---|
+| A, brighter | 4054946076626363520 | 19.630 | 264.554311, −32.272281 |
+| B, fainter | 4054623369967196928 | 20.125 | 263.930694, −32.449296 |
+
+A magnitude measures brightness. Larger values mean a fainter source. A colour is the magnitude in a shorter-wavelength filter minus the magnitude in a longer-wavelength filter. A smaller colour means the light is bluer. Epoch J2016.0 is the standard reference year for Gaia DR3 sky positions. A and B are about 0.56 degrees apart on the sky. Their labels stay fixed for all calculations. [Gaia DR3](https://doi.org/10.1051/0004-6361/202243940)
+
+## What the telescopes measured
+
+Gaia observed these stars from an orbit around the Sun–Earth L2 Lagrange point, about 1.5 million kilometres beyond Earth. Two telescopes in Chile measured the same stars through different filters. In each survey we subtracted the colour of A from the colour of B. We compare the sign across surveys. Each survey has its own filter response. In VPHAS+, `u−r2` pairs the ultraviolet `u` filter with `r2`, the red exposure taken in the same observing block as `u` and `g`. [Gaia DR4 overview](https://www.cosmos.esa.int/web/gaia/dr4) · [DECaPS2](https://doi.org/10.3847/1538-4365/aca594) · [VPHAS+](https://doi.org/10.1093/mnras/stu394)
+
+| Survey and measured colour | Star A | Star B | B minus A, in magnitudes |
+|---|---:|---:|---:|
+| Gaia DR3, blue minus red (BP−RP) | −0.260 | −0.099 | +0.161 ± 0.237 |
+| DECaPS2, green minus near-infrared (g−i) | −0.362 | −0.653 | −0.290 ± 0.030 |
+| VPHAS+, ultraviolet minus red (u−r2) | −0.26 | −0.77 | −0.510 ± 0.073 |
+
+The difference column uses unrounded catalogue values (−0.6528 minus −0.3624 equals −0.2904 for DECaPS2, which rounds to −0.290 rather than −0.291). The errors are one estimated standard deviation from the four brightness measurements in each difference. The calculation assumes independent measurement errors. Adding a further 0.03 magnitude of calibration uncertainty per band and star gives errors of 0.067 for DECaPS2 and 0.095 for VPHAS+. A second set of VPHAS+ measurements also gives a negative difference. The earlier Gaia difference is 0.68 standard deviations from zero. [Measurements and quality checks](files/photometry/PHOTOMETRY.md)
+
+![Measured colour differences in three surveys](files/colour_order.png)
+
+We also fitted the original DECaPS2 images. We used singular value decomposition to separate light from each candidate and its neighbours. The fainter candidate was bluer by 0.40 magnitude in green minus near-infrared. Changing the fitted image width or the patch size gave 0.29–0.50 magnitude in the same direction. These measurements reuse the DECaPS2 exposures. [Images, fit, and source record](files/image-fit/README.md)
+
+## How often did Gaia change an earlier colour order?
+
+We started with 2,153 white dwarf candidates selected from Gaia DR2 in twelve fields in the plane of the Milky Way. Of these, 1,511 had a unique positional match with the same identifier in DR3 and a DECaPS2 counterpart. Requiring usable light measurements in all three ground filters left 1,490 stars. The brightness and blue-colour cuts retained 851. We formed pairs in the same field that resembled A and B in brightness, in both ground colours, and in the magnitude of the opposing Gaia DR2 colour difference (0.08–0.25 magnitude). We chose these retrospective cuts around the measured properties of A and B rather than pre-registering them before DR3, and we archived the exact cuts and all 186 pairs. The DECaPS2 team published the ground catalogue after DR3. [DR2 candidate catalogue](https://doi.org/10.1093/mnras/sty3016) · [Selection and source queries](files/historical_transfer/HISTORICAL.md)
+
+**Gaia DR3 reversed the colour order in 121 of 186 pairs (65.1%).** Keeping the old Gaia order was correct for the other 65. The main selection matched on raw disagreement size rather than on the disagreement-to-error ratio; restricting the 186 pairs to those with an earlier Gaia disagreement below one standard deviation (comparable to the target pair's 0.68 standard deviations) gave **87 of 131 reversals (66.4%)**, and matching directly on the individual DR2 colour uncertainties gave **107 of 158 (67.7%)**. The 186 pairs share 135 stars. In 2,000 trials that let each star appear only once, the median trial had **38 disjoint pairs** (95% range 35–40) and a median reversal rate of 65.8%. Removing one contributing field at a time gave rates from 62.8% to 69.2%. A separate test that resampled whole stars gave a wider 95% range of 48% to 81%. Limiting the comparison to the target pair's angular scale left few examples: of four pairs within 0.75 degrees, one reversed. Under a 65% rate, observing one or fewer reversals in four pairs has a ~13% binomial chance; we do not adjust the forecast downward for this subsample because four pairs are too few to outweigh the larger sample. No pair in the Butterfly Cluster field met all the criteria. [Historical results](files/historical_transfer/reference/replay.json)
+
+We use **65%** as a judgement about this specific release, conditional on two usable colours. It is the rounded rate for the main historical comparison. The chance can differ because Gaia reused some observations, the processing changed, and the target field is crowded. The remaining 35% includes a tie or a repeat of the old order.
+
+## Does the result depend on one way of fitting colour?
+
+Raddi and colleagues used spectra to confirm white dwarfs in the plane of the Milky Way. Fifteen have Gaia DR3 colours with estimated errors below 0.40 magnitude and ground measurements in three filters. For pairs separated by at least 0.20 magnitude in ultraviolet minus green and 0.10 in green minus red, 29 of 34 had the same order in Gaia. We chose the cuts after looking at the two targets. These pairs also share stars. [Raddi et al.](https://doi.org/10.1093/mnras/stw042) · [Control stars and fits](files/colour_models/EVIDENCE.md)
+
+We used singular value decomposition (SVD) to find the main pattern of change in the two ground colours. We centred and scaled each colour on the training stars and gave stars with better Gaia measurements more weight. The first pattern accounted for 79% of the weighted variation in the two colours. That pattern alone predicted a Gaia colour difference of −0.238 magnitude for B minus A. With both patterns the result was −0.250. When each control star was left out in turn, the root mean square prediction error (the square root of the average squared error across individual stars) was 0.204 magnitude with one pattern, 0.218 with two, and 0.240 with only a constant. The small control set limits the precision. [SVD calculation](files/svd_colours.py) · [Numerical results](files/svd_results.json)
+
+A separate calculation used the total Gaia brightness and the ground colours while withholding the two Gaia colours. At an assumed distance of 453 parsecs and a shared dust reddening of 0.14 magnitude, models with hydrogen outer layers predicted a difference of −0.179 magnitude. Models with helium outer layers gave −0.146. A parsec is about 3.26 light years. Dust reddening measures how much dust changes the colour. Different amounts of dust along the two lines of sight can change the result. The fainter candidate reaches a limit of the model grid. The brighter candidate's red light also differs from the best fit. The available data do not give a secure revised cooling age for either star. [Model assumptions and stress tests](files/colour_models/EVIDENCE.md)
+
+## Why the forecast could fail
+
+DECaPS2 resolves a brighter red neighbour 2.30 arcseconds from A and another 2.74 arcseconds from B. An arcsecond is one 3,600th of a degree. Red light from a neighbour could enter Gaia's measurement of the candidate. Gaia DR3 flagged one blue and one red visit to B as blended. Its red flux measurement for B had a signal-to-noise ratio of only 5.2 (the measured flux was 5.2 times its estimated statistical uncertainty), so random noise alone is large. A different reduction of partly overlapping ground images gave nearly the same g−r for A and B and the opposite order in r−i. Its measurements in the i filter had large scatter. An infrared catalogue also finds red sources close to both positions. Their contribution to Gaia's optical light is unknown. [Optical measurements](files/photometry/PHOTOMETRY.md) · [Infrared field check](files/infrared/SOURCE.txt) · [Gaia photometry validation](https://gea.esac.esa.int/archive/documentation/GEDR3/Data_processing/chap_cu5pho/cu5pho_sec_photProc/cu5pho_ssec_photVal.html)
+
+## The fixed Gaia DR4 test
+
+1. Run the supplied query against the released catalogue. It reads the two fixed DR3 identifiers from `gaiadr4.dr3_neighbourhood.dr3_source_id`, takes `source_id` from that table as the DR4 identifier, and also returns `angular_distance` (milliarcseconds) and `magnitude_difference` (DR4 minus DR3 G magnitude) for diagnostics, ordered by `dr3_source_id, angular_distance`. Each star must have exactly one distinct DR4 row with `probable_match` true, and the two DR4 identifiers must differ. Note a known matching risk: the Gaia DR4 draft data model defines `probable_match` as `angular_distance < 60` milliarcseconds and `-0.25 <= magnitude_difference <= +0.35` magnitude. Because both targets are faint (G ≈ 20) sources near brighter red neighbours, improved DR4 deblending could shift G outside that window and set `probable_match` to false for the true counterpart; in that case the test is **unscorable** (not falsified), and the diagnostic columns expose why. [Exact query](files/dr4.adql)
+2. Use `phot_bp_mean_mag` and `phot_rp_mean_mag` from `gaiadr4.gaia_source` for each DR4 `source_id`. Compute each colour as blue minus red (`phot_bp_mean_mag - phot_rp_mean_mag`) in exact decimal arithmetic rather than reading the pre-computed `bp_rp` column, so last-digit float rounding in `bp_rp` cannot flip an exact zero. Subtract A's colour from B's colour using the catalogue values at their supplied precision.
+3. **A difference below zero counts as a reversal. A difference of zero or above counts against the prediction.** No significance threshold applies. A missing or ambiguous match, a shared DR4 row, or a missing magnitude makes the test unscorable. Use only the two named tables (`gaiadr4.dr3_neighbourhood` and `gaiadr4.gaia_source`). The draft includes a CSV scoring script that prints JSON diagnostics and exits with code `0` when scored (`reversed` or `did_not_reverse`), `2` when `unscorable`, and `1` on an input or schema error. A missing product or a schema change that prevents this exact test must be reported. [Scoring code](files/score_dr4.py) · [ESA draft data model, sections 2 and 7](https://www.cosmos.esa.int/web/gaia/dr4#datamodel)
+
+## Reproduce the investigation
+
+From the draft folder, run the commands below. The first verifies the saved evidence, repeats the pre-release calculations offline, and exercises the scoring rules and CLI exit codes. It uses Python, NumPy, pandas, SciPy, and Matplotlib. The second command scores the CSV exported from the fixed query after release. Keep the source identifiers as exact ASCII integers when exporting.
+
+```sh
+python files/reproduce.py
+python files/score_dr4.py dr4-results.csv
+```
+
+The analysis used public pre-release measurements. The source URLs, catalogue queries, original numerical inputs, software, peer review, and results are under `files/`. Input archives include SHA-256 fingerprints so readers can identify the exact data used. The catalogue teams and their data terms are credited in the measurement notes. When inspected on 1 December 2026, the campaign listed five direct contributions and no subquestions, and we found no earlier forecast of this pair's DR4 colour order in the entries searched. [Earlier discoveries and SCI methods](files/literature_review.md) · [Peer review](files/review_fable52.md) · [Campaign prediction directory](https://sciscape.io/gaia-dr4)
+
+This contribution addresses campaign `sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e`. [Campaign charter](https://sciscape.io/p/404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e)

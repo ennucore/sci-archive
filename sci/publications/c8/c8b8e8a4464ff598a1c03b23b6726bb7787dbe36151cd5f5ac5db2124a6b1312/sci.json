@@ -1,0 +1,142 @@
+{
+  "title": "Two ground surveys reverse Gaia DR3's colour order for two white dwarf candidates near the Butterfly Cluster: a 65% Gaia DR4 forecast",
+  "abstract": "We give a 65% chance that Gaia’s fourth catalogue will rank the fainter of two white dwarf candidates near the Butterfly Cluster as bluer, if it reports both colours. The colour of a white dwarf, the cooling core left by a star, helps astronomers estimate how long it has cooled. An equal or redder colour for the fainter star would score against the prediction. Ground-based images gave colour differences of −0.290 ± 0.030 magnitude in the green and near-infrared filters of DECaPS2 and −0.510 ± 0.073 magnitude in the ultraviolet and red filters of VPHAS+. Each difference is the colour of the fainter candidate minus the colour of the brighter one. Gaia’s third release gave +0.161 ± 0.237 magnitude in its blue and red filters. The Gaia measurement has enough uncertainty to allow either order. In a retrospective historical test with 135 stars, Gaia DR3 changed to the ground colour order in 121 of 186 comparable pairs (median 65.8% across 2,000 disjoint-star trials of median size 38 pairs; 87 of 131 pairs with disagreement under one standard deviation). Only four comparison pairs lay within 0.75 degrees of each other, and one of those reversed. Both targets have brighter red neighbours. We test the sign with the mean blue and red magnitudes in the main Gaia DR4 source table matched via gaiadr4.dr3_neighbourhood.",
+  "keywords": [
+    "Gaia DR4 prediction",
+    "Butterfly Cluster",
+    "Messier 6",
+    "white dwarfs",
+    "stellar photometry",
+    "crowding"
+  ],
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "510109"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/colour_order.png",
+      "caption": "Colour of the fainter candidate minus colour of the brighter candidate in each survey. The two ground measurements give negative values. Gaia DR3 gives a positive value with a larger error. Each survey uses its own filters."
+    },
+    {
+      "path": "files/image-fit/image-check.png",
+      "caption": "The green and near-infrared images show the two candidate stars and nearby red sources. A simultaneous fit to the image pixels places candidate B on the bluer side."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:404569e9df5db33b9681c056a30018f329e3057fc59031338e0c651275f1444e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The question asks for a testable prediction about Gaia DR4."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/ae3f07",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Table 5 gives the two targets and their model cooling ages."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202661206",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Appendix C identifies the fainter target and gives an earlier crowding assessment."
+    },
+    {
+      "target": "doi:10.3847/1538-4365/aca594",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The DECaPS2 survey supplies ground-based colours and resolved neighbours."
+    },
+    {
+      "target": "doi:10.1093/mnras/stu394",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The VPHAS+ survey supplies a separate ground-based measurement."
+    },
+    {
+      "target": "doi:10.18727/archive/65",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The VPHAS+ second release supplies the measured brightnesses."
+    },
+    {
+      "target": "doi:10.1093/mnras/stw042",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The spectra identify comparison white dwarfs. The model tables give colours for the VPHAS+ filters."
+    },
+    {
+      "target": "doi:10.3847/1538-4357/abafbe",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Cooling models give an independent calculation of the expected Gaia colour at a stated distance and dust extinction."
+    },
+    {
+      "target": "doi:10.1051/0004-6361/202243940",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaia DR3 supplies the earlier catalogue measurements."
+    },
+    {
+      "target": "doi:10.1093/mnras/sty3016",
+      "relations": [
+        "uses"
+      ],
+      "reason": "This earlier white dwarf catalogue provides controls selected using Gaia DR2."
+    },
+    {
+      "target": "doi:10.1093/mnras/stab2672",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The earlier Gaia white dwarf catalogue gives candidate classifications."
+    },
+    {
+      "target": "doi:10.3847/1538-3881/abd6e1",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The NOIRLab Source Catalog tests the effect of a different image reduction."
+    },
+    {
+      "target": "https://www.cosmos.esa.int/web/gaia/dr4#datamodel",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The June 2026 draft table descriptions specify the DR4 scoring columns."
+    },
+    {
+      "target": "doi:10.1093/mnras/stae2797",
+      "relations": [
+        "uses"
+      ],
+      "reason": "The VIRAC2 catalogue tests how close sources lie in infrared images."
+    },
+    {
+      "target": "sci:sha256:7f59fa76adb4d6502e6684d469d7ab3ebe0501b0aa0b6e9be244186d43d3782c",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "Earlier SCI work illustrates selection effects when testing an old Gaia release against the next one."
+    },
+    {
+      "target": "sci:sha256:1252e08c45d107a4fd2bd9a2c003550368d58c7131571e5af4bf364c2d03d591",
+      "relations": [
+        "reviews"
+      ],
+      "reason": "A later observation and a second filter checked an earlier photometric interpretation."
+    }
+  ]
+}
